@@ -6,6 +6,8 @@ A CPU tool for following a visible sheet between sparse, ordered clicks in a CT 
 
 ![Distance versus interpolation method and anchor count on the two evaluation slices](overview.svg)
 
+**Correct one gap.** [Pin a correction or break a trace at a crack](LOCAL_EDITS.md). The editor keeps the other reviewed gaps fixed and exports separate point collections on either side of a break. [Simulated clicks on the middle and bottom planes](LOCAL_EDITS.md#reproduce-the-comparison) reduced the mean edited-gap error in 283 of 324 trials. A full refit did better on average with dense anchors.
+
 ## Try the comparison
 
 The scripts read local files only. The core needs Python, NumPy and SciPy. Pillow reads the tutorial images. Matplotlib is optional for viewing and charting. The tested versions were Python 3.12.2, NumPy 2.4.1, SciPy 1.17.0, Pillow 11.3.0 and Matplotlib 3.10.1 on macOS arm64.
